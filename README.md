@@ -1,0 +1,2 @@
+# TrainingAI
+belajar BOT AI
